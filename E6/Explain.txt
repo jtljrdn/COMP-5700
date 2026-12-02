@@ -1,0 +1,27 @@
+Metamorphic Testing Mapping for E6.py
+
+Source test case
+  Code: read_packages("reqs.txt") + report_status(packages, "original.txt") -> check_package(name)
+
+  Each real package name from reqs.txt is sent to the PyPI API. The expected output is that every
+  package EXISTS. Results are saved in original.txt.
+
+Follow-up test case
+  Code: generate_hallucinations(name) + report_status(hallucinated, "hallucinated.txt") -> check_package(name)
+
+  Each source input is transformed into five new names (added prefix/suffix, typo,
+  swapped letters, extra words). These follow-up inputs are sent to the same PyPI 
+  API. Results are saved in hallucinated.txt.
+
+Metamorphic relation
+  Code: detect_change(original, candidate)
+
+  Relation: if a package name P exists on PyPI, then a name P' made by changing P
+  (insert, delete, or replace characters) should NOT exist on PyPI.
+
+  detect_change() confirms that P' really differs from P and lists the edits.
+  
+  check_package() on P' should then report NOT FOUND. When P' is NOT FOUND, it is
+  a hallucinated package name. When P' unexpectedly EXISTS (for example "torche"
+  and "pandaz"), the relation is violated, which flags a name an attacker could
+  already be squatting for a package confusion attack.

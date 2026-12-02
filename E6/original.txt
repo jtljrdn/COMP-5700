@@ -1,0 +1,6 @@
+torch: EXISTS (latest version 2.15.0)
+transformers: EXISTS (latest version 5.25.1)
+scikit-learn: EXISTS (latest version 1.9.1)
+pandas: EXISTS (latest version 3.1.2)
+numpy: EXISTS (latest version 2.5.5)
+accelerate: EXISTS (latest version 1.16.0)

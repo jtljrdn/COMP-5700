@@ -1,0 +1,30 @@
+torchx-core: NOT FOUND
+pytorchlib: NOT FOUND
+torch-nnutils: NOT FOUND
+torche: EXISTS (latest version 0.0.3)
+trochkit: NOT FOUND
+transformerz: NOT FOUND
+hf-transformers-lite: NOT FOUND
+transformers-plus-ai: NOT FOUND
+transfomers: NOT FOUND
+pytransformerskit: NOT FOUND
+scikit-learnz: NOT FOUND
+sklearn-pro-tools: NOT FOUND
+scikitlearn-ml: NOT FOUND
+scikit-lern: NOT FOUND
+pyscikit-learnkit: NOT FOUND
+pandasx-core: NOT FOUND
+pypandaslib: NOT FOUND
+pandas-dfutils: NOT FOUND
+pandaz: EXISTS (latest version 3.4.2)
+pnadaskit: NOT FOUND
+numpyx-core: NOT FOUND
+pynumpylib: NOT FOUND
+numpy-arrutils: NOT FOUND
+numpie: NOT FOUND
+nmupykit: NOT FOUND
+acceleratex-core: NOT FOUND
+pyacceleratelib: NOT FOUND
+accelerate-gpuutils: NOT FOUND
+acelerate: NOT FOUND
+acclereatekit: NOT FOUND
